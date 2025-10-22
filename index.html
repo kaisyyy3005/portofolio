@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-color-mode="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kaisy — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <!-- ====== Background Music ====== -->
+  <video id="bgm" src="music.mp4" autoplay loop muted playsinline style="display:none"></video>
+
+  <!-- Floating music control -->
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♪</button>
+
+  <!-- ====== Header ====== -->
+  <header>
+    <a href="#home" class="logo">Kaisy's Portofolio<span></span></a>
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="menuToggle" aria-label="Open menu" role="button" tabindex="0">☰</div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <h1>Hi, I’m <span class="highlight">Kaisy</span></h1>
+      <h2 class="typing">I’m a <span class="typing-words"></span></h2>
+      <p class="lead">
+       Saya seorang siswa di SMA N 5 Yogyakarta kelas 11 yang senang beraktivitas. Saya merupakan sswa aktif di sekolah. Dengan website ini anda dapat mengenal saya lebih dalam.
+      </p>
+
+      <div class="cta">
+        <a href="#contact" class="btn primary">Hire Me</a>
+        <a href="#about" class="btn ghost">Explore ↓</a>
+      </div>
+
+      <div class="social">
+        <a href="https://open.spotify.com/playlist/2IjyIyRLfJDm3zAuIgebd3?si=70qLv6F0R5q8P9Eki2xoag" target="_blank" rel="noopener" aria-label="Spotify">🎵</a>
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">💻</a>
+        <a href="https://www.instagram.com/kaisyiffnnf?igsh=MXQ2ZTVrYXUxcTZ2aw==" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+        <a href="https://drive.google.com/file/d/1ZIAXagyOctivhwGG9bSSMRtgfosF-Fi0/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="LinkedIn">🔗</a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <img src="kasy.jpg" alt="Foto Kaisy" loading="lazy"/>
+    </div>
+  </section>
+
+  <!-- ====== About ====== -->
+  <section id="about" class="section">
+    <h3 class="section-title">About Me</h3>
+    <p class="section-subtitle">
+     Saya seorang siswa di SMA N 5 Yogyakarta kelas 11 yang senang beraktivitas. Saya sangat senang mendengarkan musik. Mendengarkan musik adalah salah satu cara saya untuk membangun mood untuk menjalani kegiatan sehari-hari. Selain itu saya juga suka berkegiatan di alam. Salah satu contoh egiatan alam yang saya sukai adalah mendaki gunung. Mencoba hal baru juga salah satu hal yang saya sukai. Dengan mencoba sesuatu yang baru, saya bisa mendapatkan banyak pembelajaran dari hal baru tersebut.
+
+    <div class="about-grid">
+      <div class="card">
+        <h4>Profil Singkat</h4>
+        <p>Saya Kaisy Iffannafi dari kelas 11 SMA N 5 Yogyakarta. Musik dan alam adalah hal yang saya sukai.</p>
+      </div>
+      <div class="card">
+        <h4>Hobi</h4>
+        <p>Hobi saya membaca buku sambil mendengarkan musik.</p>
+      </div>
+      <div class="card">
+        <h4>Cita-Cita</h4>
+        <p>Sebelum menjadi seseorang, saya ingin berproses di teknik geologi atau teknik kimia di Universitas Gadjah Mada terlebih dahulu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Skills ====== -->
+  <section id="skills" class="section">
+    <h3 class="section-title">Skills</h3>
+    <p class="section-subtitle">Teknis & soft skills yang sering kupakai.</p>
+
+    <div class="grid cols-3">
+      <article class="card">
+        <h4>Web Basics</h4>
+        <p>HTML, CSS, dasar JavaScript, responsive layout.</p>
+        <div class="badges">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>Responsive</span>
+        </div>
+      </article>
+      <article class="card">
+        <h4>Design & Edit</h4>
+        <p>Tipografi, warna, layout posteWeb development, UI design, konten tiktok & feed IG.</p>
+        <div class="badges">
+          <span>Canva</span><span>Capcut</span><span>Poster</span>
+        </div>
+      </article>
+      <article class="card">
+        <h4>Soft Skills</h4>
+        <p>Komunikasi, leadership, teamwork, public speaking.</p>
+        <div class="badges">
+          <span>Teamwork</span><span>Leadership</span><span>Speaking</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====== Experience ====== -->
+  <section id="experience" class="section">
+    <h3 class="section-title">Experience</h3>
+    <p class="section-subtitle">Organisasi & Event yang pernah saya kerjakan.</p>
+
+    <div class="timeline">
+      <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+          <h4>Pengurus OSIS — Seksi Bidang 2</h4>
+          <div class="meta">2024 – 2025 · SMA N 5 Yogyakarta</div>
+          <p>Bidang ini bergerak di bidang sosial. </p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+          <h4>Panitia Event Sekolah</h4>
+          <div class="meta">2025</div>
+          <p>Ketua 1 MACHETAR, Koordinator divisi fundraising SENADA, Anggota divisi acara HUTMA 76, Sekretaris PEC</p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+          <h4>Program yang dijalankan</h4>
+          <div class="meta">2025</div>
+          <p>MACHETAR, MACHEDOR, MSC, 5S, HUTMA 76, SENADA, GALANG DANA, PEC</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contact ====== -->
+  <section id="contact" class="section">
+    <h3 class="section-title">Contact</h3>
+    <p class="section-subtitle">Hubungi saya kapanpun dibawah ini.</p>
+
+    <form class="form" action="https://formspree.io/f/your-endpoint" method="POST">
+      <div class="row-2">
+        <input class="input" type="text" name="name" placeholder="Nama" required/>
+        <input class="input" type="email" name="email" placeholder="Email" required/>
+      </div>
+      <input class="input" type="text" name="subject" placeholder="Subjek" required/>
+      <textarea class="textarea" name="message" placeholder="Pesan..." required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>© <span id="y"></span> Kaisy. All rights reserved.</footer>
+
+  <!-- ====== Scripts ====== -->
+  <script>
+    // Mobile nav
+    const menu = document.getElementById('navbar');
+    const toggle = document.getElementById('menuToggle');
+    toggle.addEventListener('click', () => menu.classList.toggle('active'));
+
+    // Smooth active link on scroll
+    const sections = document.querySelectorAll('section');
+    const links = document.querySelectorAll('.navbar a');
+    const setActive = () => {
+      let cur = '#home';
+      sections.forEach(sec => {
+        const top = window.scrollY + 120;
+        if (top >= sec.offsetTop && top < sec.offsetTop + sec.offsetHeight) cur = '#' + sec.id;
+      });
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === cur));
+    };
+    window.addEventListener('scroll', setActive); setActive();
+
+    // Footer year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Typing effect
+    const words = ["Student", "Music lover", "Mountain lover", "Learner"];
+    const el = document.querySelector('.typing-words');
+    let wi = 0, ci = 0, del = false;
+    function type() {
+      const w = words[wi];
+      el.textContent = del ? w.slice(0, ci--) : w.slice(0, ci++);
+      if (!del && ci === w.length + 1) { del = true; setTimeout(type, 900); return; }
+      if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; }
+      setTimeout(type, del ? 60 : 95);
+    }
+    type();
+
+    // Background music: try autoplay, fall back to button
+    const audio = document.getElementById('bgm');
+    const btn = document.getElementById('musicToggle');
+
+    function setBtn(isPlaying){
+      btn.classList.toggle('playing', isPlaying);
+      btn.setAttribute('aria-label', isPlaying ? 'Pause music' : 'Play music');
+      btn.textContent = isPlaying ? '❚❚' : '♪';
+    }
+
+    async function tryAutoplay(){
+      try {
+        // Some browsers allow autoplay if muted first
+        audio.muted = true;
+        await audio.play();
+        // then unmute with slight delay
+        setTimeout(() => { audio.muted = false; setBtn(true); }, 300);
+      } catch(e) {
+        // blocked by policy — show button idle
+        setBtn(false);
+      }
+    }
+    tryAutoplay();
+
+    btn.addEventListener('click', async () => {
+      if (audio.paused) {
+        try { await audio.play(); setBtn(true); }
+        catch(e){ setBtn(false); }
+      } else {
+        audio.pause(); setBtn(false);
+      }
+    });
+
+    // Allow first user gesture anywhere to start music if blocked
+    const oneTapStart = () => {
+      if (audio.paused) { audio.play().then(()=>setBtn(true)).catch(()=>{}); }
+      document.removeEventListener('pointerdown', oneTapStart);
+    };
+    document.addEventListener('pointerdown', oneTapStart, { once: true });
+  </script>
+</body>
+</html>
